@@ -11,7 +11,7 @@ require (
 	github.com/go-playground/universal-translator v0.18.1
 	github.com/go-playground/validator/v10 v10.30.2
 	github.com/goware/errorx v0.0.0-20150526135951-6c5540545f5f
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.28.0
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0
 	github.com/jinzhu/inflection v1.0.0
 	github.com/phogolabs/flaw v0.0.0-20230111045222-8efffb46800b
 	github.com/phogolabs/inflate v0.0.0-20221219134934-20b57c865748
